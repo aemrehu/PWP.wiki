@@ -3,7 +3,7 @@
 |**Group Number**|     |                        
 |**Project title** |    |                       
 |Aleksi Rehu|         |                 
-|Arimo Pukari|         |                
+|Arsi Pukari|         |                
 |Santeri Heikkinen|         |                   
 |Tomi Pantsar|         |                               
 |Evaluation mode |      |                   
