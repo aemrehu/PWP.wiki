@@ -146,7 +146,7 @@ The client using our API will be different from what is usually using the Fake S
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|API description|All|3.5| 
 |||| 
 |||| 
 |||| 
