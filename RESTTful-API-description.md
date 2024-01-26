@@ -107,7 +107,10 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: A client application could be a user interface for sales-personnel which provides information on product inventory. There would be information such as amounts of products, prices, names and product codes. It would have the possibility to search, add and modify products. Also, the stock quantity would be automatically adjusted in the database when a purchase transaction is made.
+
+There could also be a client application for end users (=customers making the purchases), which would use the same API but have only limited view and rights in order to perform actions in the application. So, basically they could only make purchase transactions there which would communicate with API and update the inventory levels accordingly.
+
 
 
 
@@ -131,9 +134,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: The Fake Store API implements an interface between a web application, an online store backend and database. The Fake Store API is similar to our planned API. It is used in developing and testing e-commerce applications. 
 
-The Fake Store API implements REST principles. It supports all HTTP methods, GET, POST, PUT, PATCH and DELETE.
+The Fake Store API implements REST principles. It supports all HTTP methods: GET, POST, PUT, PATCH and DELETE.
 
-The client using our API will be different from what is usually using the Fake Store API, as our API will be used by an application for sales-persons and Fake Store API is used by customer's client.
+The client using our API will be different from what is usually using the Fake Store API, as our API will be primarily used by an application for sales-persons and Fake Store API is used by customer's client.
 
 
 ---
