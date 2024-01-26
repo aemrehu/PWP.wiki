@@ -93,7 +93,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: <img src="uploads/PWP_dl1_graph.png"></img>
 
 ---
 
