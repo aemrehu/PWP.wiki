@@ -129,7 +129,12 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: The Fake Store API implements an interface between a web application, an online store backend and database. The Fake Store API is very similar to our planned API. It is used in developing and testing e-commerce applications. The client using our API will be different from what is usually using the Fake Store API, as our API will be used by an application for sales-persons and Fake Store API is used by customer's client.
+:pencil2: The Fake Store API implements an interface between a web application, an online store backend and database. The Fake Store API is similar to our planned API. It is used in developing and testing e-commerce applications. 
+
+The Fake Store API implements REST principles. It supports all HTTP methods, GET, POST, PUT, PATCH and DELETE.
+
+The client using our API will be different from what is usually using the Fake Store API, as our API will be used by an application for sales-persons and Fake Store API is used by customer's client.
+
 
 ---
 
