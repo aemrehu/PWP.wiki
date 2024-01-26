@@ -88,8 +88,8 @@ This section is important because it outlines the concepts that you will later i
 </details>
 
 ---
-
-:pencil2: <img src="uploads/PWP_dl1_graph.png"></img>
+:pencil2: The end user engages with the client application, performing various interactions such as searching for specific products. Subsequently, the client application establishes communication with the API through HTTP requests. API uses the Python + Flask framework to communicate with the SQLite database. Database contains products that have at least the following attributes: ID, description, price and quantity. Information fetched from the database is returned as a JSON format, and then returned back to the client. Client then processes the information into readable content.
+ <img src="uploads/PWP_dl1_graph.png"></img>
 
 ---
 
