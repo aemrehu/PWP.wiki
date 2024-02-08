@@ -93,15 +93,31 @@ Order
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Order id|unique, autoincrement|primary key|
-|customerId|integer|not null|Customer id|not null|foreign key to Customer|
-|created_at|TimeStamp|not null|Creation time of the order|not null, automatic timestamp|| 
+|customerId|integer|not null|Customer id||foreign key to Customer|
+|created_at|TimeStamp|not null|Creation time of the order|automatic timestamp|| 
 
 Product order
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|not null|Order id|unique, autoincrement|primary key|
-|customerId|integer|not null|Customer id|not null|foreign key to Customer|
-|created_at|TimeStamp|not null|Creation time of the order|not null, automatic timestamp|| 
+|id|integer|not null|Product order id|unique, autoincrement|primary key|
+|orderId|integer|not null|Order id||foreign key to Order|
+|productId|integer|not null|Product id||foreign key to Product|
+|quantity|integer|not null|Product order quantity|default 1||
+
+Product
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|not null|Product order id|unique, autoincrement|primary key|
+|name|varchar(64)|not null|Product name|||
+|desc|varchar(128)|not null|Product description|||
+|price|float|not null|Product price|||
+
+Stock
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|productId|integer|not null|Product id|unique|primary key, foreign key to Product|
+|quantity|integer|qty >= 0|Product quantity|||
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
