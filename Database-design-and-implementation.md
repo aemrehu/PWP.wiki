@@ -82,7 +82,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **Customer**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|not null|Customer id|unique, autoincrement|primary key| 
 |firstName|varchar(64)|not null|Customer first name||| 
 |lastName|varchar(64)|not null|Customer last name||| 
