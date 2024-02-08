@@ -88,6 +88,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+<img src="uploads/DB_schema.png"></img>
+
 ---
 
 ## Database implementation
