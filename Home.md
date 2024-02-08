@@ -1,7 +1,7 @@
 |**Programmable Web Project** <br/>   *Spring 2024*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Web store** |    |                       
+|**Online Store API** |    |                       
 |Aleksi Rehu|         |                 
 |Arsi Pukari|         |                
 |Santeri Heikkinen|         |                   
