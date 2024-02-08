@@ -79,7 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-**Customer**
+**Customer** – purpose of the customer table is to record basic details about customers who have made product orders, and to establish a connection with a particular order.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Customer id|unique, autoincrement|primary key| 
@@ -88,14 +88,14 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |email|varchar(64)||Customer email||| 
 |phone|varchar(13)||Customer phone number||| 
 
-**Order**
+**Order** – purpose of the order table is to list each and every individual order
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Order id|unique, autoincrement|primary key|
 |customerId|integer|not null|Customer id||foreign key to Customer|
 |created_at|TimeStamp|not null|Creation time of the order|automatic timestamp|| 
 
-**Product order**
+**Product order** – purpose of this table is to explain what products the order contains
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Product order id|unique, autoincrement|primary key|
@@ -103,7 +103,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |productId|integer|not null|Product id||foreign key to Product|
 |quantity|integer|not null|Product order quantity|default 1||
 
-**Product**
+**Product** – purpose of this table is to list the details of each individual type of product 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Product order id|unique, autoincrement|primary key|
@@ -111,7 +111,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |desc|varchar(128)|not null|Product description|||
 |price|float|not null|Product price|||
 
-**Stock**
+**Stock** – purpose of this table is to keep track of the quantity of each type of product
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |productId|integer|not null|Product id|unique|primary key, foreign key to Product|
