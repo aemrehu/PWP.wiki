@@ -79,13 +79,29 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-
+Customer
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ebin|||||| 
-||||||| 
-||||||| 
+|id|integer|not null|Customer id|unique, autoincrement|primary key| 
+|firstName|varchar(64)|not null|Customer first name||| 
+|lastName|varchar(64)|not null|Customer last name||| 
+|email|varchar(64)||Customer email||| 
+|phone|varchar(13)||Customer phone number||| 
+
+Order
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|not null|Order id|unique, autoincrement|primary key|
+|customerId|integer|not null|Customer id|not null|foreign key to Customer|
+|created_at|TimeStamp|not null|Creation time of the order|not null, automatic timestamp|| 
+
+Product order
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|not null|Order id|unique, autoincrement|primary key|
+|customerId|integer|not null|Customer id|not null|foreign key to Customer|
+|created_at|TimeStamp|not null|Creation time of the order|not null, automatic timestamp|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
