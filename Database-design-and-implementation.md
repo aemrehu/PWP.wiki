@@ -79,7 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-Customer
+**Customer**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -89,14 +89,14 @@ Customer
 |email|varchar(64)||Customer email||| 
 |phone|varchar(13)||Customer phone number||| 
 
-Order
+**Order**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Order id|unique, autoincrement|primary key|
 |customerId|integer|not null|Customer id||foreign key to Customer|
 |created_at|TimeStamp|not null|Creation time of the order|automatic timestamp|| 
 
-Product order
+**Product order**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Product order id|unique, autoincrement|primary key|
@@ -104,7 +104,7 @@ Product order
 |productId|integer|not null|Product id||foreign key to Product|
 |quantity|integer|not null|Product order quantity|default 1||
 
-Product
+**Product**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Product order id|unique, autoincrement|primary key|
@@ -112,7 +112,7 @@ Product
 |desc|varchar(128)|not null|Product description|||
 |price|float|not null|Product price|||
 
-Stock
+**Stock**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |productId|integer|not null|Product id|unique|primary key, foreign key to Product|
