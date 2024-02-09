@@ -161,8 +161,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Database design|All|2.5| 
+|Database schema|All|2| 
+|Database implementation|All|2.5|
