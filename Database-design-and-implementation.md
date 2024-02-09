@@ -122,6 +122,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 <img src="uploads/DB_schema.png"></img>
 
+<img src="uploads/DBeaver_diagram.png"></img>
+
 ---
 
 ## Database implementation
