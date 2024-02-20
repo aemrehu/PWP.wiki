@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: The OnlineStore API serves as a key component for efficient inventory management. This RESTful API enables communication between a client and a dedicated database (SQLite), while emphasizing core functionalities for tracking, updating and maintaining a product inventory. The primary functionalities include the ability to retrieve detailed information, add new products to the inventory, update existing products details, and adjust inventory quantities after a sales transaction. The API operates within the context of a larger system, where tasks outside of inventory management are handled in other components.
+:pencil2: The OnlineStore API is designed to streamline the inventory management process within a retail environment. Its main role is to take care of the real-time tracking, updating, and maintenance of product inventories, serving as a link between inventory data and client applications. This API does not include all the aspects of retail operations but focuses specifically on inventory-related functionalities, making it a specialized component within a broader retail management system. Its integration allows for efficient and accurate inventory control, which is important for ensuring product availability, optimizing stock levels, and enhancing overall sales operations.
 
 ---
 
