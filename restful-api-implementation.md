@@ -159,7 +159,13 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2:
+
+**Addressability:** Each available resource can be addressed with a unique resource identifier (URI). E.g. Every individual customer can be addressed via /customers/\<UUID>/.
+
+**Uniform Interface:** The API conforms to the established principles of RESTful APIs, and uses the HTTP methods in a uniform manner with same meanings. In this case the used methods are GET, POST, PUT, and  DELETE. With GET you always retrieve the desired information on an individual "item" (e.g. customer, product, product order) or an entire collection (e.g. list of all customers or products) of items. POST is always used to add a new resource to a collection. And PUT is always used to edit/replace a desired resource's information. Correspondingly DELETE is always used to delete a resource from a collection.
+
+**Statelessness:** Each request from client to API is independent and carries all the information needed to perform and fulfill the desired operation. The API neither relies on any stored client state or information from a previous request. E.g. when trying to retrieve a specific product, the request is successfully fulfilled only if the correct product name is given. 
 
 ---
 
