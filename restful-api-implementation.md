@@ -142,6 +142,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
+While testing out the application we kept running into the same 500 internal server error in 'products'. However, due to functional tests we managed to trace the issue back to url_for function, where it was setup incorrectly. 
+
 ---
 
 ## REST conformance
