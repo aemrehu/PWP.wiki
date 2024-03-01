@@ -142,7 +142,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-The main problem we ran into while conducting tests on the application, was that we consistently encountered a 500 internal server error within the 'products' section. Through functional testing, we were able to trace the issue back to the 'url_for' function, which was miconfigured. 
+The main problem we ran into while conducting tests on the application, was that we consistently encountered a 500 internal server error within the 'products' section. Through functional testing, we were able to trace the issue back to the 'url_for' function, which was misconfigured. It is worth noting that during the entire implementation process we conducted continuous testing, and thus eliminated small emerging issues as they came up.
 
 ---
 
