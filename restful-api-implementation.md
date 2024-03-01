@@ -56,8 +56,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|Customer item| /customers/\<customer:customer>/ | retrieves, modifies, and deletes the information of an individual customer based on UUID | GET, PUT, DELETE  | Yes |
+|Customer collection| /customers/ | retrieves the list of all customers, as well as provides a way to add new ones | GET, POST | Yes |
+|Product item| /products/\<product:name>/ | retrieves, modifies, and deletes the information of an individual product based on product name| GET, PUT, DELETE | Yes |
+|Product collection| /products/ | retrieves the list of all products, as well as provides a way to add new ones                     | GET, POST | Yes |
+|Order item| /orders/\<order:order>/ | retrieves, modifies, and deletes the information of an individual order based on order id |  GET, PUT, DELETE  | Yes |
+|Order collection| /orders/ | retrieves the list of all orders, as well as provides a way to add new ones                      |  GET, POST | Yes |
+|ProductOrder item| /productorders/\<productoder:productorder>/ | retrieves, modifies, and deletes the information of an individual productorder based on productorder id |  GET, PUT, DELETE | Yes |
+|ProductOrder collection| /productorders/ |retrieves the list of all product orders, as well as provides a way to add new ones | GET, POST | Yes |
+|Stock item| /stock/\<product:product>/ | modify the quantity of a single product based on product id | PUT | Yes |
+|Stock collection| /stock/ | retrieves the list of each product's quantity | GET | Yes |
 
 ---
 
