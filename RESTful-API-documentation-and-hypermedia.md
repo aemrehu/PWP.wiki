@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: <img src="uploads/API_state_diagram.png"></img>
 
 ---
 ## Hypermedia implementation 
