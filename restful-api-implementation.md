@@ -227,7 +227,29 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+All JSON schemas are of type "object", so the data is a JSON object.
+
+```
+Customer schema
+properties: firstName, lastName, email, phone
+required: firstName, lastName, email
+
+Order schema
+properties: customerId, createdAt
+required: customerId, createdAt
+
+ProductOrder schema
+properties: orderId, productId, quantity
+required: orderId, productId, quantity
+
+Product schema
+properties: name, desc, price
+required: name, desc, price
+
+Stock schema
+properties: productId, quantity
+required: productId, quantity
+```
 
 ---
 
