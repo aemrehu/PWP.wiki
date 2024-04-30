@@ -58,7 +58,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Customer item| /customers/\<customer:customer>/ | retrieves, modifies, and deletes the information of an individual customer based on UUID | GET, PUT, DELETE  | Yes |
 |Customer collection| /customers/ | retrieves the list of all customers, as well as provides a way to add new ones | GET, POST | Yes |
-|Product item| /products/\<product:name>/ | retrieves, modifies, and deletes the information of an individual product based on product name| GET, PUT, DELETE | Yes |
+|Product item| /products/\<product:product>/ | retrieves, modifies, and deletes the information of an individual product based on product name| GET, PUT, DELETE | Yes |
 |Product collection| /products/ | retrieves the list of all products, as well as provides a way to add new ones                     | GET, POST | Yes |
 |Order item| /orders/\<order:order>/ | retrieves, modifies, and deletes the information of an individual order based on order id |  GET, PUT, DELETE  | Yes |
 |Order collection| /orders/ | retrieves the list of all orders, as well as provides a way to add new ones                      |  GET, POST | Yes |
