@@ -198,15 +198,13 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 In the source code, there are five custom URL converters: ProductConverter, CustomerConverter, OrderConverter, ProductOrderConverter and StockConverter. Each of the converters have two methods: to_python and to_url.
 
+```
 ProductItem uses ProductConverter and converts URL /products/<product:product>/ with property "name"
-
 CustomerItem uses CustomerConverter and converts URL /customers/<customer:customer>/ with property "uuid"
-
 OrderItem uses OrderConverter and converts URL /orders/<order:order>/ with property "id"
-
 ProductOrderItem uses ProductOrderConverter and converts URL /productorders/<productorder:productorder>/ with property "id"
-
 StockItem uses StockConverter and converts URL /stock/<stock:product>/ with property "productId"
+```
 
 URL converters are effective in handling URL parameters, as they validate the parameters with type checking, when querying Python objects from the database. They are simple to use with resources defined in the API.
 
