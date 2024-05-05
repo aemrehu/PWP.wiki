@@ -138,8 +138,15 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+The project uses Mason as its mediatype (application/vnd.mason+json).
+We chose Mason because it offers convenient ways to add namespaces, error responses and hypermedia controls to different resources that the API uses. It provides custom link relations between the resources, enabling for client users to navigate in the application and access information easier.
 
+Since the project uses at least 10 different resource types (Collections and Items),
+it was apparent to include link relations between the Customer, Product, ProductCollection, Order and Stock resources for easier navigation.
+There may have been challenges related to client implementation, user interface and user experience, if we used routing paths defined in the IANA standard.
+
+For each database model, the Collection and Item resource types are linked together which enables the Connectedness principle in the API. Items can be navigated in the following manner: Customer <-> Order <-> ProductOrder <-> Product <-> Stock. Collections for each model can be accessed from the corresponding Item resource (CustomerCollection <-> CustomerItem).
+Detailed application states and resource relations are demonstrated in the application state diagram.
 
 ---
 
