@@ -121,7 +121,14 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on  the main errors you have solved thanks to the functional tests.*
+
+:pencil2:
+The main problem we ran into while implementing tests on the application, was that we couldn't anymore produce the "IntegrityError" when adding duplicate objects to database. Even though the Customer email was set to "unique", then adding existing email to database, the application didn't catch the conflict after `db.session.commit()`.
+We solved this problem by checking that the database didn't contain the email included in the response body, before adding the new customer to database.
+
+For other resources such as Order (post), we checked that the customer exists before adding new order for it. In Product resource, we checked that duplicate product names cannot be added to the database.
+
+It is worth noting that during the entire implementation process we conducted continuous testing, and thus eliminated small emerging issues as they came up.
 
 ---
 ## Justification on Hypermedia Implementation
