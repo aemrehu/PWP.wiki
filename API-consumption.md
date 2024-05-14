@@ -59,7 +59,11 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+:pencil2: Our client application is targeted for the use of a store keeper, who has to maintain a catalog of different products and orders.
+
+The client has tabs for customers, orders, products and stock status. Each tab features a table view which has all necessary columns. On the top of each page there are buttons for different actions. Actions vary from Refreshing the page to Editing an entry. 
+
+The client utilizes most of the Onlinestore API:s resources. Each collection GET is used for fetching data. Collection POST methods are used to create new entries. 
 
 ---
 
