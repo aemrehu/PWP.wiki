@@ -93,7 +93,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|not null|Order id|unique, autoincrement|primary key|
-|customerId|integer|not null|Customer id||foreign key to Customer|
+|customerId|string(36)|not null|Customer uuid||foreign key to Customer|
 |created_at|TimeStamp|not null|Creation time of the order|automatic timestamp|| 
 
 **Product order** – purpose of this table is to explain what products the order contains
@@ -119,7 +119,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |quantity|integer|qty >= 0|Product quantity|||
 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: *Diagrams are not exact representations of current implementation. See differences above.*
 
 <img src="uploads/DB_schema.png"></img>
 

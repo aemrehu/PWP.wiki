@@ -58,11 +58,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Customer item| /customers/\<customer:customer>/ | retrieves, modifies, and deletes the information of an individual customer based on UUID | GET, PUT, DELETE  | Yes |
 |Customer collection| /customers/ | retrieves the list of all customers, as well as provides a way to add new ones | GET, POST | Yes |
-|Product item| /products/\<product:name>/ | retrieves, modifies, and deletes the information of an individual product based on product name| GET, PUT, DELETE | Yes |
+|Product item| /products/\<product:product>/ | retrieves, modifies, and deletes the information of an individual product based on product name| GET, PUT, DELETE | Yes |
 |Product collection| /products/ | retrieves the list of all products, as well as provides a way to add new ones                     | GET, POST | Yes |
 |Order item| /orders/\<order:order>/ | retrieves, modifies, and deletes the information of an individual order based on order id |  GET, PUT, DELETE  | Yes |
 |Order collection| /orders/ | retrieves the list of all orders, as well as provides a way to add new ones                      |  GET, POST | Yes |
-|ProductOrder item| /productorders/\<productoder:productorder>/ | retrieves, modifies, and deletes the information of an individual productorder based on productorder id |  GET, PUT, DELETE | Yes |
+|ProductOrder item| /productorders/\<productorder:productorder>/ | retrieves, modifies, and deletes the information of an individual productorder based on productorder id |  GET, PUT, DELETE | Yes |
 |ProductOrder collection| /productorders/ |retrieves the list of all product orders, as well as provides a way to add new ones | GET, POST | Yes |
 |Stock item| /stock/\<product:product>/ | modify the quantity of a single product based on product id | PUT | Yes |
 |Stock collection| /stock/ | retrieves the list of each product's quantity | GET | Yes |
@@ -196,7 +196,19 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+In the source code, there are five custom URL converters: ProductConverter, CustomerConverter, OrderConverter, ProductOrderConverter and StockConverter. Each of the converters have two methods: to_python and to_url.
+
+```
+ProductItem uses ProductConverter and converts URL /products/<product:product>/ with property "name"
+CustomerItem uses CustomerConverter and converts URL /customers/<customer:customer>/ with property "uuid"
+OrderItem uses OrderConverter and converts URL /orders/<order:order>/ with property "id"
+ProductOrderItem uses ProductOrderConverter and converts URL /productorders/<productorder:productorder>/ with property "id"
+StockItem uses StockConverter and converts URL /stock/<stock:product>/ with property "productId"
+```
+
+URL converters are effective in handling URL parameters, as they validate the parameters with type checking, when querying Python objects from the database. They are simple to use with resources defined in the API.
+
+In the other hand, URL converters can sometimes lead to unexpected behavior. For example, not handling the case when there is a missing URL parameter in the database. Because URL converters use database queries, they can sometimes slow down your client application.
 
 ---
 
@@ -213,7 +225,29 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+All JSON schemas are of type "object", so the data is a JSON object.
+
+```
+Customer schema
+properties: firstName, lastName, email, phone
+required: firstName, lastName, email
+
+Order schema
+properties: customerId, createdAt
+required: customerId, createdAt
+
+ProductOrder schema
+properties: orderId, productId, quantity
+required: orderId, productId, quantity
+
+Product schema
+properties: name, desc, price
+required: name, desc, price
+
+Stock schema
+properties: productId, quantity
+required: productId, quantity
+```
 
 ---
 
