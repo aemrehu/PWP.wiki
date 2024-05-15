@@ -119,6 +119,8 @@ Describe at least one client and one service that could use your Web API. You mu
 
 There could also be a client application for end users (=customers making the purchases), which would use the same API but have only limited view and rights in order to perform actions in the application. So, basically they could only make purchase transactions there which would communicate with API and update the inventory levels accordingly.
 
+An example of a service could be something like a statistics server, which would poll our API for data and display it in an anonymized format. It could display the data on a website with tables and diagrams.
+
 
 
 
