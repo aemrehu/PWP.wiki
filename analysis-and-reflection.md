@@ -123,7 +123,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Filling up analysis and reflection|All|1.5| 
+|Filling up analysis and reflection part|All|1.5| 
 |||| 
 |||| 
 |||| 
