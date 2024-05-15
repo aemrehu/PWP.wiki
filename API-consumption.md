@@ -63,7 +63,7 @@ You must provide a description of the application. You must clarify which are th
 
 The client has tabs for customers, orders, products and stock status. Each tab features a table view which has all necessary columns. On the top of each page there are buttons for different actions that can be taken within that tab for the convenience of the user. Actions vary from Refreshing the page to Editing an entry and Creating a new entry to the table. Note that some actions such as refreshing the tables are automated after making changes to the table.
 
-The client utilizes all available Onlinestore API:s resources. Each collection GET is used for fetching data from the corresponding resource. Collection POST methods are used to create new entries.  
+The client utilizes all available Onlinestore API:s resources. Each collection GET is used for fetching data from the corresponding resource. Collection POST methods are used to create new entries. For individual items fetching of data via GET, updating (certain) information via PUT, and deleting a specific entry via DELETE is also possible.
 
 ---
 
