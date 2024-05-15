@@ -60,25 +60,6 @@ Explain how you would improve your RESTful API and your client application. Try 
 If looking at the technical choices we could make in order to improve our Onlinestore API, implementing caching and authentication are definitely some. Implementing caching could make the client application faster, as it is currently somewhat slow. Authentication would be a mandatory functionality for a real-life online store to ensure security and proper access control.
 
 ---
-## Future Work
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
-
-</bloquote>
-
-</details>
-
----
-
-
-
-:pencil2:
----
 
 ## Lessons learnt
 <details>
