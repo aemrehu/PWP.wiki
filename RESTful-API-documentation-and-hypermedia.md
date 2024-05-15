@@ -200,4 +200,3 @@ For all resources you must cover:
 |Hypermedia design|All|8| 
 |Hypermedia implementation|All|11| 
 |Restful API testing|All|4| 
-|||| 
