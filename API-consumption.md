@@ -61,9 +61,9 @@ You must provide a description of the application. You must clarify which are th
 ---
 :pencil2: Our client application is targeted for the use of a store keeper in retail sales, who has to maintain a catalog of different products, orders, and a list of customers who have made orders from the store.
 
-The client has tabs for customers, orders, products and stock status. Each tab features a table view which has all necessary columns. On the top of each page there are buttons for different actions. Actions vary from Refreshing the page to Editing an entry. 
+The client has tabs for customers, orders, products and stock status. Each tab features a table view which has all necessary columns. On the top of each page there are buttons for different actions that can be taken within that tab for the convenience of the user. Actions vary from Refreshing the page to Editing an entry and Creating a new entry to the table. Note that some actions such as refreshing the tables are automated after making changes to the table.
 
-The client utilizes all of the Onlinestore API:s resources. Each collection GET is used for fetching data from the corresponding resource. Collection POST methods are used to create new entries. DELET 
+The client utilizes all available Onlinestore API:s resources. Each collection GET is used for fetching data from the corresponding resource. Collection POST methods are used to create new entries.  
 
 ---
 
