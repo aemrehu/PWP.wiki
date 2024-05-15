@@ -123,6 +123,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
 ---
 
 ## Resources allocation
