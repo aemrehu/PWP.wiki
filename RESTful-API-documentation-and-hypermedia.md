@@ -197,7 +197,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Hypermedia design|All|8| 
+|Hypermedia implementation|All|11| 
+|Restful API testing|All|4| 
 |||| 
