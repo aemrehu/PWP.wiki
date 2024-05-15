@@ -126,7 +126,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: <img src="uploads/ScreenFlow_diagram.png"></img>
 
 ## Client implementation
 
