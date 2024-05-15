@@ -60,6 +60,25 @@ Explain how you would improve your RESTful API and your client application. Try 
 If looking at the technical choices we could make in order to improve our Onlinestore API, implementing caching and authentication are definitely some. Implementing caching could make the client application faster, as it is currently somewhat slow. Authentication would be a mandatory functionality for a real-life online store to ensure security and proper access control.
 
 ---
+## Future Work
+<details>
+<summary>
+:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+</summary>
+
+<bloquote>
+Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
+
+</bloquote>
+
+</details>
+
+---
+
+
+
+:pencil2:
+---
 
 ## Lessons learnt
 <details>
@@ -79,7 +98,8 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: We recognized several aspects that could be improved if we were to start a similar project from scratch. First, implementing tests immediately after developing each feature would have been wise when looking backwards. In our current approach, we delayed testing until later stages of the project, so it ended up being a big workload at once. Because of this, it took a lot of time to get tests implemented and it also made it more difficult to identify and isolate bugs. By integrating test development into our regular workflow, we could have detected some issues earlier and that way ensured higher code quality throughout the project.
 Another improvement we would make is keeping the documentation up to date in parallel with development of the project. During the project, we very often postponed documentation work until just before the deadlines, which resulted in a bit rushed and less thorough documentation process. Regularly updating documentation as we implemented new features and changes would have made the process more manageable and also could have helped in avoiding some pitfalls.
-Also, we learned that making a thorough impact analysis when making changes to the codebase is important. In our project, changes were sometimes implemented without fully considering their effects on other parts of the system, leading to unexpected issues and increased debugging efforts. On top of that, we would focus more on the planning process at the beginning of the project. With this project, some of the choices made at the beginning had to be fixed later on which caused quite a lot of unnecessary work that could have been avoided with better planning.
+Also, we learned that making a thorough impact analysis when making changes to the codebase is important. In our project, changes were sometimes implemented without fully considering their effects on other parts of the system, leading to unexpected issues and increased debugging efforts. 
+On top of that, we would focus more on the planning process at the beginning of the project. With this project, some of the choices made at the beginning had to be fixed later on which caused quite a lot of unnecessary work that could have been avoided with better planning.
 ---
 
 
