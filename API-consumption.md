@@ -168,8 +168,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 Screenshots:
 
+**Customers tab view:**
 <img src="uploads/client-customers-view.png"></img>
+
+**Order tab, order details view:**
 <img src="uploads/client-order-details-view.png"></img>
+
+**Products tab, product edit view:**
 <img src="uploads/client-product-edit-view.png"></img>
 
 
