@@ -10,9 +10,9 @@
 </summary>
 
 <bloquote>
-In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4. 
+In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4.
 
-In addition, you must include an auxiliary service that interacts with your API (and possibly the client). 
+In addition, you must include an auxiliary service that interacts with your API (and possibly the client).
 
 </strong>
 <h3>CHAPTER GOALS</h3>
@@ -33,7 +33,7 @@ In addition, you must include an auxiliary service that interacts with your API 
 </summary>
 
 <bloquote>
-You can get a maximum of 30 points after completing this section. You can check more detailed assessment criteria in the Lovelace return box for Deadline 5. 
+You can get a maximum of 30 points after completing this section. You can check more detailed assessment criteria in the Lovelace return box for Deadline 5.
 </bloquote>
 
 </details>
@@ -84,8 +84,9 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: <img src="uploads/use_case_diagram.png"></img>
-*Draw your diagram here including a discussion of use cases*
+
+:pencil2: *Draw your diagram here including a discussion of use cases*
+<img src="uploads/use_case_diagram.png"></img>
 
 ---
 
@@ -107,6 +108,10 @@ Draw a diagram of the client layout. Students can use any software they want to 
 ---
 
 :pencil2: *Add your diagrams here*
+
+Here is the layout for customers tab. Other tabs follow the same pattern.
+
+<img src="uploads/gui-layout-customers.png"></img>
 
 ---
 
@@ -161,6 +166,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+Screenshots:
+
+<img src="uploads/client-customers-view.png"></img>
+<img src="uploads/client-order-details-view.png"></img>
+<img src="uploads/client-product-edit-view.png"></img>
+
+
 ---
 
 
@@ -175,7 +187,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 </summary>
 
 <bloquote>
-You must provide a description of the service. You must clarify which are the goals of the service and how it interacts with your API (and possibly the client). The service can be autonomous entity that does some automated work on the API (data cleaning, calculating composites etc.), or it can be commanded from the client interface to perform heavier tasks that would clog the API server itself (statistics generation, recommendation algorithms etc.). 
+You must provide a description of the service. You must clarify which are the goals of the service and how it interacts with your API (and possibly the client). The service can be autonomous entity that does some automated work on the API (data cleaning, calculating composites etc.), or it can be commanded from the client interface to perform heavier tasks that would clog the API server itself (statistics generation, recommendation algorithms etc.).
 
 </bloquote>
 
@@ -244,8 +256,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
