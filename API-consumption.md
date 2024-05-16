@@ -84,7 +84,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+:pencil2: <img src="uploads/use_case_diagram.png"></img>
+*Draw your diagram here including a discussion of use cases*
 
 ---
 
@@ -125,7 +126,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: <img src="uploads/ScreenFlow_diagram.png"></img>
 
 ## Client implementation
 
