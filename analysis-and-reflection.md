@@ -79,7 +79,7 @@ Discuss in this section the things that you would have done differently if you s
 
 Another improvement we would make is keeping the documentation up to date in parallel with development of the project. During the project, we very often postponed documentation work until just before the deadlines, which resulted in a bit rushed and less thorough documentation process. Regularly updating documentation as we implemented new features and changes would have made the process more manageable and also could have helped in avoiding some pitfalls.
 
-Also, we learned that making a thorough impact analysis when making changes to the codebase is important. In our project, changes were sometimes implemented without fully considering their effects on other parts of the system, leading to unexpected issues and increased debugging efforts. 
+Also, we learned that making a thorough impact analysis when making changes to the codebase is important. In our project, changes were sometimes implemented without fully considering their effects on other parts of the system, leading to unexpected issues and increased debugging efforts.
 
 On top of that, we would focus more on the planning process at the beginning of the project. With this project, some of the choices made at the beginning had to be fixed later on which caused quite a lot of unnecessary work that could have been avoided with better planning.
 
@@ -102,7 +102,12 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2:
+Time management was one of the main challenges as usual. We ended up doing a lot of the work just before deadlines and therefore unnecessarily burdened ourselves.
+
+Otherwise there were no major difficulties, just the kind that is natural to development work.
+
+Database design was one of the easiest parts, as it should be because it is covered by other courses.
 
 ---
 
@@ -122,15 +127,22 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2:
+Overall, the course has been very well executed, and the education has been clearly thought through. The lovelace exercises have been crucial in understanding the core concepts and ideas of the course, and we appreciate the extensive course materials. Not to mention that only very rarely has been there moments, where the group had no clear direction to go in, which in turn only gives credit to how well planned out the course actually is.
+
+Some very good ideas are introduced in the wiki chapters that need to be filled out. But many times the actually good "planning phase" exercises are only done after already completing the said task, which is a shame. We'd like there to be more emphasis on completing these planning related tasks before the actual project task
+
+Some of the wiki tasks could have better descriptions of what to do. Especially concerning diagrams in the first phases. Many of these diagrams are something that the students have never worked with before, so a bit more instruction or direction would go a long way.
+
+To be honest, the workload is not in line with the 5 ETCS of this course. There is very much work in the project even for a group of four students. This course should be worth 8 ETCS as it extends over 2 periods.
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Filling up analysis and reflection part|All|1.5| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Filling up analysis and reflection part|All|2.5|
+<!-- |||| -->
+<!-- |||| -->
+<!-- |||| -->
+<!-- |||| -->

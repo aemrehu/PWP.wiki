@@ -85,7 +85,18 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+:pencil2: The scenarios are centered around the customer, the store keeper using the system, and vendor who supplies the store with products.
+
+The first scenario, and the most common interaction would be the customer looking to purchase something from the store. This is the logical place where incorrect/outdated customer information could be updated or new customer entry created if no previous entry exists on that customer. After which the order can be created, which would in turn automatically update the stock number based on what products the customer had purchased.
+
+In the case something has gone wrong with the order process, such as wrong quantity of products is entered into the system or the customer wants to cancel, the order can be deleted, and a new one created by the aforementioned process.
+
+The customer may lastly then want to request to see what information is stored on him/her. If requested the information can be deleted on the said customer, but then no more purchases can be made.
+
+Between the store keeper and the vendor the stocking of products available in the store takes place. If the shop keeper buys something in stock, the stock gets updated, and if the product does not exist beforehand, the product gets created in the catalogue.
+
+Shopkeeper can also edit/delete products from the catalogue as they wish. Order information can also be checked the same way.
+
 <img src="uploads/use_case_diagram.png"></img>
 
 ---
@@ -107,7 +118,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:
 
 Here is the layout for customers tab. Other tabs follow the same pattern.
 
@@ -164,7 +175,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2:
 
 Screenshots:
 
@@ -261,8 +272,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
-||||
+|Ideating and designing client|All|2|
+|Initial implementation|All|6|
+|Fixing and further development|All|8|
+<!-- |||| -->
+<!-- |||| -->

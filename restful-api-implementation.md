@@ -44,7 +44,7 @@ You can get a maximum of 20 points after completing this section. More detailed 
 </summary>
 
 <bloquote>
-A list of all resourcess. Each resource should include its URL, a short description and supported methods. You should mark also which is the name of the class implementing the resource (if you have implemented such resource) Consider that you do not need to implement every resource you initially planned. &nbsp; The minimum requirements are summarized in the <a href="https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/pwp-project-work-assignment/#minimum-requirements-and-constraints">Minimum requirements section</a> from the Project work assignment. 
+A list of all resourcess. Each resource should include its URL, a short description and supported methods. You should mark also which is the name of the class implementing the resource (if you have implemented such resource) Consider that you do not need to implement every resource you initially planned. &nbsp; The minimum requirements are summarized in the <a href="https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/pwp-project-work-assignment/#minimum-requirements-and-constraints">Minimum requirements section</a> from the Project work assignment.
 
 </bloquote>
 
@@ -94,7 +94,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 </ol>
 <em>Do not forget to include in the <a href="doc/README.md">README.md</a> file which is the path to access to your application remotely.</em>
 
-<strong>NOTE: Your code MUST be clearly documented. </strong>For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail). 
+<strong>NOTE: Your code MUST be clearly documented. </strong>For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail).
 &nbsp;<strong>In addition should be clear which is the code you have implemented yourself and which is the code that you have borrowed from other sources. Always provide a link to the original source. This includes links to the course material.</strong>
 </bloquote>
 
@@ -167,7 +167,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 **Uniform Interface:** The API conforms to the established principles of RESTful APIs, and uses the HTTP methods in a uniform manner with same meanings. In this case the used methods are GET, POST, PUT, and  DELETE. With GET you always retrieve the desired information on an individual "item" (e.g. customer, product, product order) or an entire collection (e.g. list of all customers or products) of items. POST is always used to add a new resource to a collection. And PUT is always used to edit/replace a desired resource's information. Correspondingly DELETE is always used to delete a resource from a collection.
 
-**Statelessness:** Each request from client to API is independent and carries all the information needed to perform and fulfill the desired operation. The API neither relies on any stored client state or information from a previous request. E.g. when trying to retrieve a specific product, the request is successfully fulfilled only if the correct product name is given. 
+**Statelessness:** Each request from client to API is independent and carries all the information needed to perform and fulfill the desired operation. The API neither relies on any stored client state or information from a previous request. E.g. when trying to retrieve a specific product, the request is successfully fulfilled only if the correct product name is given.
 
 ---
 
@@ -219,7 +219,7 @@ In the other hand, URL converters can sometimes lead to unexpected behavior. For
 :bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
 </summary>
 <bloquote>
-Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
+Write a short description of your JSON schemas, including key decision making for choosing how to validate each field.
 </bloquote>
 </details>
 
@@ -288,7 +288,5 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|All|10| 
-|Documentation|All|2|
-
-
+|Implementation|All|15|
+|Documentation|All|4|
